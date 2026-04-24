@@ -1,4 +1,4 @@
-package slimeknights.mantle.data.datamap;
+﻿package slimeknights.mantle.data.datamap;
 
 import com.google.common.base.Splitter;
 import com.google.common.collect.Maps;
@@ -42,7 +42,7 @@ public class StateVariantStringBuilder {
     return this;
   }
 
-  /** Builds the final string. Based on {@link net.minecraftforge.client.model.generators.VariantBlockStateBuilder#toString()}*/
+  /** Builds the final string. Based on {@link net.neoforged.neoforge.client.model.generators.VariantBlockStateBuilder#toString()}*/
   @Override
   @SuppressWarnings({"unchecked", "rawtypes"})  // not another good way to handle it
   public String toString() {

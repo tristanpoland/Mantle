@@ -1,11 +1,11 @@
-package slimeknights.mantle.registration.deferred;
+﻿package slimeknights.mantle.registration.deferred;
 
 import com.mojang.brigadier.arguments.ArgumentType;
 import net.minecraft.commands.synchronization.ArgumentTypeInfo;
 import net.minecraft.commands.synchronization.ArgumentTypeInfos;
 import net.minecraft.commands.synchronization.SingletonArgumentInfo;
 import net.minecraft.core.registries.Registries;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.neoforge.registries.RegistryObject;
 import slimeknights.mantle.registration.RegistrationHelper;
 
 import java.util.function.Supplier;

@@ -1,4 +1,4 @@
-package slimeknights.mantle.client.book.data.element;
+﻿package slimeknights.mantle.client.book.data.element;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonDeserializationContext;
@@ -17,7 +17,6 @@ import net.minecraft.nbt.StringTag;
 import net.minecraft.core.NonNullList;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.StringUtil;
-import net.minecraftforge.registries.ForgeRegistries;
 import slimeknights.mantle.client.book.repository.BookRepository;
 import slimeknights.mantle.recipe.ingredient.SizedIngredient;
 

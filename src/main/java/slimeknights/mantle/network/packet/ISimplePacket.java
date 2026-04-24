@@ -1,12 +1,12 @@
 package slimeknights.mantle.network.packet;
 
 import net.minecraft.network.FriendlyByteBuf;
-import net.minecraftforge.network.NetworkEvent;
-
-import java.util.function.Supplier;
+import net.neoforged.neoforge.network.handling.IPayloadContext;
 
 /**
- * Packet interface to add common methods for registration
+ * Packet interface to add common methods for registration.
+ * In NeoForge 1.21, handlers receive {@link IPayloadContext} directly instead of
+ * the old {@code Supplier<NetworkEvent.Context>}.
  */
 public interface ISimplePacket {
   /**
@@ -16,8 +16,9 @@ public interface ISimplePacket {
   void encode(FriendlyByteBuf buf);
 
   /**
-   * Handles receiving the packet
-   * @param context  Packet context
+   * Handles receiving the packet.
+   * @param context  Payload context — call {@code context.enqueueWork(Runnable)} for thread-safe work.
+   *                 No need to call {@code setPacketHandled()} — NeoForge handles this automatically.
    */
-  void handle(Supplier<NetworkEvent.Context> context);
+  void handle(IPayloadContext context);
 }

@@ -1,4 +1,4 @@
-package slimeknights.mantle.registration.deferred;
+﻿package slimeknights.mantle.registration.deferred;
 
 import com.google.common.collect.ImmutableSet;
 import com.mojang.datafixers.types.Type;
@@ -9,7 +9,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.entity.BlockEntityType.BlockEntitySupplier;
-import net.minecraftforge.registries.RegistryObject;
+import net.neoforged.neoforge.registries.RegistryObject;
 import slimeknights.mantle.registration.object.EnumObject;
 
 import javax.annotation.Nullable;

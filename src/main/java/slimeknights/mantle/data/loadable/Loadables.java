@@ -1,4 +1,4 @@
-package slimeknights.mantle.data.loadable;
+﻿package slimeknights.mantle.data.loadable;
 
 import net.minecraft.ResourceLocationException;
 import net.minecraft.core.Direction;
@@ -25,10 +25,9 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
-import net.minecraftforge.common.ToolAction;
-import net.minecraftforge.common.loot.LootModifierManager;
-import net.minecraftforge.fluids.FluidType;
-import net.minecraftforge.registries.ForgeRegistries;
+import net.neoforged.neoforge.common.ToolAction;
+import net.neoforged.neoforge.common.loot.LootModifierManager;
+import net.neoforged.neoforge.fluids.FluidType;
 import slimeknights.mantle.client.model.util.ModelHelper;
 import slimeknights.mantle.data.loadable.common.GsonLoadable;
 import slimeknights.mantle.data.loadable.common.LazyRegistryLoadable;

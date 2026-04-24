@@ -1,9 +1,9 @@
-package slimeknights.mantle.client.model.util;
+﻿package slimeknights.mantle.client.model.util;
 
 import net.minecraft.client.resources.model.Material;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.inventory.InventoryMenu;
-import net.minecraftforge.client.model.geometry.IGeometryBakingContext;
+import net.neoforged.neoforge.client.model.geometry.IGeometryBakingContext;
 
 import java.util.Map;
 
